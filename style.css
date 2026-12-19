@@ -52,3 +52,9 @@ html{overflow-x:clip}.roles p{font-size:16px}.roles h4:first-child{margin-top:0}
  .social:is(:hover,:focus-visible) svg{transform:scale(1.1)}
 }
 @media(max-width:450px){.socials{gap:3px;padding:5px 7px}.social svg{width:48px;height:48px}.contact-links{gap:15px}}
+.hero .actions{gap:14px 22px}
+.resume-links{display:flex;align-items:center;gap:14px}
+.resume-links .socials{border:0;border-radius:0;padding:0;background:transparent;gap:1px}
+.resume-links svg{width:44px;height:44px}
+@media(max-width:1120px){.hero .actions{gap:12px}.resume-links{gap:8px}}
+@media(max-width:360px){.resume-links{font-size:10px;gap:5px}.resume-links svg{width:40px;height:40px}}
