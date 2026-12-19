@@ -28,3 +28,10 @@ html{overflow-x:clip}.roles p{font-size:16px}.roles h4:first-child{margin-top:0}
 .kitgrid canvas,.paused .kitgrid img,.kitrow[hidden]{display:none}
 .paused .kitgrid canvas{display:block}
 @media(max-width:760px){.kitrow{display:block;padding:12px 0 22px}.kitrow h4{width:100%}.kitgrid{grid-template-columns:repeat(2,1fr);gap:7px}#filters{gap:6px;margin:24px 0}#filters button{font-size:10px;padding:8px}#story{gap:22px}.kitgrid img,.kitgrid canvas{max-width:none}}
+#activity{border-top:1px solid var(--line);padding-top:48px}
+#activity h2 em{color:var(--purple)}
+#activity figure{margin:42px 0 0}
+#activity-chart{width:100%;height:auto;display:block}
+#activity figcaption{margin-top:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:12px/1.5 Consolas,monospace;color:var(--sub)}
+#activity #source{color:var(--green)}
+@media(max-width:600px){#activity figure{margin-top:25px}#activity .kithead{align-items:start;flex-direction:column}#activity figcaption{font-size:11px}}
