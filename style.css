@@ -35,3 +35,20 @@ html{overflow-x:clip}.roles p{font-size:16px}.roles h4:first-child{margin-top:0}
 #activity figcaption{margin-top:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:12px/1.5 Consolas,monospace;color:var(--sub)}
 #activity #source{color:var(--green)}
 @media(max-width:600px){#activity figure{margin-top:25px}#activity .kithead{align-items:start;flex-direction:column}#activity figcaption{font-size:11px}}
+.contact-links{gap:22px}
+.socials{display:inline-flex;align-items:center;background:#100e1b;border:1px solid #383249;padding:6px 10px;border-radius:18px;gap:7px}
+.social{display:flex;border-radius:14px;--delay:0s;--dx:1.1px;--dy:-1.1px}
+.social.email{--delay:-1.2s;--dx:0px;--dy:-1.3px}
+.social.github{--delay:-2.4s;--dx:0px;--dy:-1.3px}
+.social:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.social .halo{opacity:.4}
+.contact-links .download{padding:12px 0;font-weight:bold}
+@keyframes contactGlow{0%,100%{opacity:.25}50%{opacity:.64}}
+@keyframes contactLift{0%,100%{transform:translate(0,0)}50%{transform:translate(var(--dx),var(--dy))}}
+@media(prefers-reduced-motion:no-preference){
+ .social .halo{animation:contactGlow 4.8s ease-in-out var(--delay) infinite}
+ .social .symbol{animation:contactLift 4.8s ease-in-out var(--delay) infinite}
+ .social svg{transition:transform .2s}
+ .social:is(:hover,:focus-visible) svg{transform:scale(1.1)}
+}
+@media(max-width:450px){.socials{gap:3px;padding:5px 7px}.social svg{width:48px;height:48px}.contact-links{gap:15px}}
